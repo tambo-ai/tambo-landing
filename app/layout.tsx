@@ -11,7 +11,6 @@ import '~/styles/css/index.css'
 
 import Script from 'next/script'
 import { GSAPRuntime } from '~/components/gsap/runtime'
-import { TurnstileScript } from '~/components/turnstile-script'
 import { siteConfig } from '~/libs/config'
 import { SEO_FALLBACK_BASE_URL } from '~/libs/seo/constants'
 import {
@@ -135,8 +134,6 @@ export default async function Layout({ children }: PropsWithChildren) {
       </head>
       {/* this helps to track Satus usage thanks to Wappalyzer */}
       <Script async>{`window.satusVersion = '${AppData.version}';`}</Script>
-      {/* Cloudflare Turnstile for contact form spam protection */}
-      <TurnstileScript />
       <body>
         <AnalyticsProvider>
           {/* Critical: CSS custom properties needed for layout */}

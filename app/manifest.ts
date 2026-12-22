@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next'
 import AppData from '~/package.json'
 import { themes } from '~/styles/colors'
 
+export const dynamic = 'force-static'
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: AppData.name,

@@ -17,7 +17,7 @@ import { useStore } from '~/libs/store'
 import s from './navigation.module.css'
 
 const LEFT_LINKS = [
-  { href: '/docs', label: 'Docs', external: true },
+  { href: siteConfig.links.docs, label: 'Docs', external: true },
   { href: '/blog', label: 'Blog' },
 ] as const
 
@@ -142,13 +142,13 @@ export function Navigation({
             ))}
             <li>
               <Link
-                href={siteConfig.links.dashboard}
+                href={siteConfig.links.github}
                 className={cn(
                   'dr-px-16 dr-h-32 rounded-full bg-mint grid place-items-center',
                   s.loginButton
                 )}
               >
-                Log in
+                Self-host
               </Link>
             </li>
           </ul>
@@ -252,10 +252,10 @@ export function Navigation({
 
             <CTA
               className={s.ctaMobile}
-              href={siteConfig.links.dashboard}
+              href={siteConfig.links.github}
               onClick={() => setIsMobileNavOpened(false)}
             >
-              Sign In
+              Self-host
             </CTA>
           </div>
         </div>

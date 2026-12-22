@@ -5,6 +5,8 @@ const APP_BASE_URL = (
   process.env.NEXT_PUBLIC_BASE_URL || SEO_FALLBACK_BASE_URL
 ).replace(/\/+$/, '')
 
+export const dynamic = 'force-static'
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {

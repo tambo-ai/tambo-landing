@@ -1,29 +1,13 @@
 import { Feed } from 'feed'
 import { getPostListItems } from '~/libs/get-posts'
+import { SEO_FALLBACK_BASE_URL } from '~/libs/seo/constants'
 
-export async function GET(request: Request) {
-  const origin = new URL(request.url).origin
-  const envBaseUrl = process.env.NEXT_PUBLIC_BASE_URL
+export const dynamic = 'force-static'
 
-  if (process.env.NODE_ENV === 'production' && !envBaseUrl) {
-    console.error(
-      'NEXT_PUBLIC_BASE_URL environment variable must be set for RSS feed in production'
-    )
-    return new Response(
-      'NEXT_PUBLIC_BASE_URL environment variable must be set',
-      {
-        status: 500,
-        headers: {
-          'Content-Type': 'text/plain; charset=utf-8',
-          'Cache-Control': 'no-store',
-        },
-      }
-    )
-  }
-
-  const rawBaseUrl = envBaseUrl ?? origin
-
-  const baseUrl = rawBaseUrl.replace(/\/+$/, '')
+export async function GET() {
+  const baseUrl = (
+    process.env.NEXT_PUBLIC_BASE_URL || SEO_FALLBACK_BASE_URL
+  ).replace(/\/+$/, '')
 
   const feed = new Feed({
     title: 'Tambo Blog',
