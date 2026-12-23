@@ -21,9 +21,10 @@ import { OrchestraTools } from '~/orchestra'
 import { fontsVariable } from '~/styles/fonts'
 
 const APP_NAME = AppData.name
-const APP_DEFAULT_TITLE = 'Tambo'
+const APP_DEFAULT_TITLE = '[Archived] Tambo — Tambo Cloud has shut down'
 const APP_TITLE_TEMPLATE = '%s'
-const APP_DESCRIPTION = AppData.description
+const APP_DESCRIPTION =
+  'Tambo Cloud shut down on October 31, 2026 and the repository is archived. Tambo remains open source and self-hostable; the team now builds Charming (usecharming.com).'
 const APP_BASE_URL = (
   process.env.NEXT_PUBLIC_BASE_URL || SEO_FALLBACK_BASE_URL
 ).replace(/\/+$/, '')

@@ -22,8 +22,8 @@ const LEFT_LINKS = [
 ] as const
 
 const RIGHT_LINKS = [
-  { href: '/#pricing', label: 'Pricing' },
-  { href: siteConfig.links.shutdownPost, label: 'Contact Us' },
+  { href: siteConfig.links.shutdownPost, label: 'Announcement' },
+  { href: 'https://usecharming.com', label: 'Charming', external: true },
 ] as const
 
 interface NavigationProps {
