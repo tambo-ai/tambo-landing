@@ -101,7 +101,10 @@ export const siteConfig = {
       },
     ],
     links: [
-      { text: 'Documentation', url: '/docs' },
+      {
+        text: 'Documentation',
+        url: process.env.NEXT_PUBLIC_DOCS_URL || 'https://docs.tambo.co',
+      },
       { text: 'License', url: '/license' },
       { text: 'Privacy Notice', url: '/privacy' },
       { text: 'Terms of Use', url: '/terms' },

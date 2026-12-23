@@ -1,22 +1,13 @@
-import { NextResponse } from 'next/server'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 
-// Caching for the llms.txt discovery redirect (llms.txt changes roughly monthly).
-// - Browser: 7 days (preserves flexibility if redirect behavior needs to change)
-// - Edge: 30 days
-// Note: intentionally omit `immutable` so we can update redirect behavior within weeks if needed.
-const REDIRECT_CACHE_BROWSER_DAYS = 7
-const REDIRECT_CACHE_EDGE_DAYS = 30
-const REDIRECT_CACHE_BROWSER_SECONDS =
-  REDIRECT_CACHE_BROWSER_DAYS * 24 * 60 * 60
-const REDIRECT_CACHE_EDGE_SECONDS = REDIRECT_CACHE_EDGE_DAYS * 24 * 60 * 60
-const REDIRECT_CACHE_CONTROL = `public, max-age=${REDIRECT_CACHE_BROWSER_SECONDS}, s-maxage=${REDIRECT_CACHE_EDGE_SECONDS}`
+export const dynamic = 'force-static'
 
-export function GET(request: Request) {
-  const target = new URL('/llms.txt', request.url)
-  // Permanent redirect to a canonical URL; strip query params to avoid variants.
-  target.search = ''
-
-  const res = NextResponse.redirect(target, 308)
-  res.headers.set('Cache-Control', REDIRECT_CACHE_CONTROL)
-  return res
+export function GET() {
+  const content = readFileSync(join(process.cwd(), 'public/llms.txt'), 'utf8')
+  return new Response(content, {
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+    },
+  })
 }

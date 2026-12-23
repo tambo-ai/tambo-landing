@@ -168,7 +168,7 @@ export function Footer() {
 
               <TitleBlock>
                 <TitleBlock.Title level="h2" className="dr-mb-8! typo-h1!">
-                  Tambo Cloud is <br /> shutting down
+                  Tambo Cloud has <br /> shut down
                 </TitleBlock.Title>
                 <TitleBlock.Subtitle className="typo-p! dt:typo-p-l!">
                   Tambo stays open source and self-hostable.

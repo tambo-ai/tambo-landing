@@ -17,7 +17,7 @@ export function SiteBanner() {
         className="group/banner flex size-full items-center justify-center px-safe text-center text-balance typo-label-m font-medium focus-visible:outline-black! -outline-offset-4"
       >
         <span>
-          Tambo Cloud is shutting down on October 31, 2026.{' '}
+          Tambo Cloud shut down on October 31, 2026.{' '}
           <span className="whitespace-nowrap underline underline-offset-2 decoration-1 dt:group-hover/banner:decoration-2">
             Read why <span aria-hidden="true">→</span>
           </span>

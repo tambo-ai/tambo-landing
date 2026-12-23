@@ -5,8 +5,9 @@ import { Wrapper } from '~/app/(pages)/_components/wrapper'
 import { HashPattern } from '~/app/(pages)/home/_components/hash-pattern'
 import { SocialCard } from '~/app/(pages)/home/_sections/social-proof'
 import { socials } from '~/app/(pages)/home/_sections/social-proof/data'
-import { ContactForm } from '~/components/contact-form'
 import { FooterContent } from '~/components/footer-content'
+import { Link } from '~/components/link'
+import { siteConfig } from '~/libs/config'
 import { getDiscordMembers } from '~/libs/discord'
 import { getGitHubStars } from '~/libs/github'
 import { ScrollToTop } from '~/libs/scroll-to-top'
@@ -89,9 +90,41 @@ export default async function ContactUsPage() {
                 </div>
               </div>
 
-              {/* Right Column - Form */}
+              {/* Right Column - Static Shutdown Notice */}
               <div className="w-full dr-max-w-480 dt:max-w-full mx-auto dt:mx-0">
-                <ContactForm />
+                <div className="rounded-lg border border-dark-grey bg-white dr-p-24 dt:dr-p-32 flex flex-col dr-gap-16">
+                  <h2 className="typo-h4 text-black">
+                    Tambo Cloud has shut down
+                  </h2>
+                  <p className="typo-p text-black opacity-80">
+                    The contact form is no longer active. Tambo Cloud shut down
+                    on October 31, 2026, and the repository is archived.
+                  </p>
+                  <p className="typo-p text-black opacity-80">
+                    Read the{' '}
+                    <Link
+                      href={siteConfig.links.shutdownPost}
+                      className="underline underline-offset-2"
+                    >
+                      shutdown announcement
+                    </Link>
+                    , join the community on{' '}
+                    <Link
+                      href={siteConfig.links.discord}
+                      className="underline underline-offset-2"
+                    >
+                      Discord
+                    </Link>
+                    , or see what the team is building now at{' '}
+                    <Link
+                      href="https://usecharming.com"
+                      className="underline underline-offset-2"
+                    >
+                      Charming
+                    </Link>
+                    .
+                  </p>
+                </div>
               </div>
             </div>
           </div>

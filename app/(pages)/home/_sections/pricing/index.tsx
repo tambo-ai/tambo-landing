@@ -54,9 +54,9 @@ export function Pricing() {
     >
       <div className="mx-auto dr-layout-grid-inner relative content-max-width">
         <TitleBlock className="dt:col-start-4 dt:col-end-10 dr-mb-56 col-span-full">
-          <TitleBlock.LeadIn>PRICING</TitleBlock.LeadIn>
+          <TitleBlock.LeadIn>STATUS</TitleBlock.LeadIn>
           <TitleBlock.Title level="h2" className="dr-mb-0!">
-            New signups <br className="mobile-only" /> are closed
+            Tambo Cloud <br className="mobile-only" /> has shut down
           </TitleBlock.Title>
         </TitleBlock>
         <div className="dt:col-start-2 dt:col-end-12 col-span-full">

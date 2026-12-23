@@ -93,25 +93,27 @@ export function Hero() {
       >
         <div className="flex dt:flex-row flex-col-reverse items-center content-max-width w-full">
           <div
-            className="dt:dr-w-col-5 flex flex-col dr-gap-16 text-center items-start z-1 columns-1"
+            className="dt:dr-w-col-5 flex flex-col dr-gap-16 text-center items-center dt:items-start z-1 columns-1"
             ref={titleRef}
           >
             <h1 className="dt:typo-hero-title typo-h3 dt:text-start ">
-              Build agents
-              <br className="mobile-only" /> that{' '}
-              <br className="desktop-only" /> speak your UI
+              Tambo Cloud <br className="desktop-only" />
+              has shut down
             </h1>
             <p className="typo-p dt:typo-p-l text-black/50 dt:dr-w-489 dr-w-263 dt:text-start">
-              An open-source toolkit for adding agents to your React app.
-              Connect your existing components—Tambo handles streaming, state
-              management, <br className="desktop-only" /> and MCP.
+              Tambo Cloud shut down on October 31, 2026 and the repository is
+              archived. Tambo remains open source and self-hostable under MIT.
+              The team is now building Charming.
             </p>
-            <div className="dr-mt-24">
+            <div className="dr-mt-24 flex flex-col dt:flex-row dr-gap-12 items-center dt:items-start">
               <CTA
                 href={siteConfig.links.shutdownPost}
                 className="bg-black! text-teal border-teal"
               >
-                read the announcement
+                read why
+              </CTA>
+              <CTA type="secondary" href="https://usecharming.com">
+                visit charming
               </CTA>
             </div>
           </div>

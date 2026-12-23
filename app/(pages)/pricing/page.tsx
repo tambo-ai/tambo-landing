@@ -8,9 +8,9 @@ import { getGitHubStars } from '~/libs/github'
 import { ScrollToTop } from '~/libs/scroll-to-top'
 
 export const metadata: Metadata = {
-  title: 'Pricing | Tambo',
+  title: '[Archived] Pricing | Tambo',
   description:
-    'Tambo Cloud is shutting down on October 31, 2026, and new signups are closed. Tambo stays open source and free to self-host.',
+    'Tambo Cloud shut down on October 31, 2026. Tambo stays open source and free to self-host.',
 }
 
 export default async function PricingPage() {
