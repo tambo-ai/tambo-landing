@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/tambo-ai/tambo-landing/compare/tambo-website-v1.5.0...tambo-website-v1.5.1) (2026-12-23)
+
+
+### Miscellaneous Chores
+
+* configure static export for GitHub Pages ([#107](https://github.com/tambo-ai/tambo-landing/issues/107)) ([5e3c185](https://github.com/tambo-ai/tambo-landing/commit/5e3c185c714d88f8f4d9f81cc63109865014157e))
+
 ## [1.5.0](https://github.com/tambo-ai/tambo-landing/compare/tambo-website-v1.4.14...tambo-website-v1.5.0) (2026-10-06)
 
 
